@@ -1,3 +1,16 @@
+
+<p align="center">
+  <img src="./kamran-github-banner.png"
+       width="100%"
+       alt="Muhammad Kamran - Full Stack MERN Developer"/>
+</p>
+
+
+
+
+
+
+
 👋 Hi, I'm Muhammad Kamran
 🚀 Full Stack MERN Developer | React.js Developer | Backend Enthusiast
 <p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Full+Stack+MERN+Developer;React.js+%26+Node.js+Developer;Backend+Development+Enthusiast;Building+Modern+Web+Applications" alt="Typing SVG" /> </p>
